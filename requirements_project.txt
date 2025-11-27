@@ -1,0 +1,10 @@
+langchain-core
+langchain-openai
+python-dotenv
+langchain-community
+langfuse==2.60.8
+qdrant-client
+langchain_qdrant
+requests
+tqdm
+ragas

@@ -1,0 +1,28 @@
+############################################
+# Minimal allowlist: push only what is needed
+############################################
+
+# Ignore everything by default
+/*
+
+# But keep these top-level files
+!/.gitignore
+!/README.md
+!/requirements_project.txt
+!/LICENSE
+
+# Keep Stage_wise_codes (source the user runs)
+!/Stage_wise_codes/
+
+# Inside Stage_wise_codes, do not commit secrets
+/Stage_wise_codes/.env
+
+# Keep only the Langfuse compose file for optional observability
+!/langfuse/
+/langfuse/*
+!/langfuse/docker-compose.yml
+
+# Optionally keep helper docs folder if needed (commented out by default)
+# !/README/
+requirements.txt
+# Everything else remains ignored
